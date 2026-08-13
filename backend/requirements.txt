@@ -4,3 +4,4 @@ sqlalchemy
 psycopg[binary]
 faster-whisper
 python-multipart
+psycopg2-binary==2.9.9
